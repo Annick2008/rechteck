@@ -1,0 +1,19 @@
+{
+    "name": "annick2008/rechteck",
+    "description": "Rechteck Flächen",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Annick2008\\Rechteck\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yannick Kreuter",
+            "email": "y.kreuterle@sbg.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
